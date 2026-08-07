@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>জামিয়া নূরে মদীনা গাজীপুর | অফিসিয়াল ওয়েবসাইট</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Bengali -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-green: #0a5c36;
+            --dark-green: #053b22;
+            --gold: #d4af37;
+            --accent-red: #c0392b;
+            --deep-blue: #1a2a3a;
+            --light-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--light-bg);
+            color: #2c3e50;
+            scroll-behavior: smooth;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: var(--dark-green);
+            color: #ffffff;
+            font-size: 14px;
+            padding: 8px 0;
+            border-bottom: 2px solid var(--gold);
+        }
+
+        .top-bar a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        /* Banner Container */
+        .main-banner {
+            width: 100%;
+            background-color: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .banner-img {
+            width: 100%;
+            max-height: 280px;
+            object-fit: contain;
+            background-color: #0d1b2a;
+        }
+
+        /* Sticky Navigation */
+        .custom-navbar {
+            background-color: var(--primary-green) !important;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar-dark .navbar-nav .nav-link {
+            color: #ffffff !important;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 12px 16px !important;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-dark .navbar-nav .nav-link:hover,
+        .navbar-dark .navbar-nav .nav-link.active {
+            color: var(--gold) !important;
+            background-color: rgba(255,255,255,0.08);
+            border-radius: 4px;
+        }
+
+        /* Breaking News Ticker */
+        .ticker-box {
+            background: #fff;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            margin-top: -15px;
+            position: relative;
+            z-index: 10;
+            border-left: 5px solid var(--accent-red);
+        }
+
+        .ticker-title {
+            background-color: var(--accent-red);
+            color: #fff;
+            padding: 10px 20px;
+            font-weight: bold;
+        }
+
+        /* Hero / Overview Cards */
+        .quick-stat-card {
+            background: linear-gradient(135deg, var(--primary-green), var(--dark-green));
+            color: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .quick-stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .quick-stat-card i {
+            font-size: 40px;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        /* Section Headings */
+        .section-title-wrap {
+            text-align: center;
+            margin-bottom: 45px;
+            position: relative;
+        }
+
+        .section-title {
+            color: var(--dark-green);
+            font-weight: 700;
+            font-size: 32px;
+            display: inline-block;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--gold);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            color: #6c757d;
+            font-size: 16px;
+            margin-top: 8px;
+        }
+
+        /* Card Customization */
+        .custom-card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+            overflow: hidden;
+            background: #ffffff;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .custom-card:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .principal-img {
+            border-radius: 12px;
+            border: 5px solid #fff;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+        }
+
+        .building-img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        /* Department Badge */
+        .dept-icon-box {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(10, 92, 54, 0.1);
+            color: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        /* Callout Box */
+        .scholarship-box {
+            background: linear-gradient(135deg, #fff5f5, #ffe6e6);
+            border-left: 6px solid var(--accent-red);
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+
+        /* Table Styling */
+        .routine-table th {
+            background-color: var(--primary-green);
+            color: white;
+        }
+
+        /* FAQ Accordion */
+        .accordion-button:not(.collapsed) {
+            background-color: rgba(10, 92, 54, 0.08);
+            color: var(--primary-green);
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-blue);
+            color: #dcdcdc;
+            padding-top: 60px;
+            padding-bottom: 20px;
+            border-top: 5px solid var(--gold);
+        }
+
+        footer h4 {
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 25px;
+            font-size: 20px;
+        }
+
+        footer a {
+            color: #b0bec5;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            background-color: #101a24;
+            padding: 20px 0;
+            margin-top: 50px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 14px;
+        }
+
+        /* Floating Contact Buttons */
+        .floating-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-decoration: none;
+        }
+
+        .floating-btn:hover {
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .badge-custom {
+            background-color: var(--gold);
+            color: #000;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <i class="fa-solid fa-location-dot text-warning me-2"></i> ডেগেরচালা (খাঁনপাড়া), ৩২নং ওয়ার্ড, গাছা, গাজীপুর মহানগর।
+                <span class="ms-4"><i class="fa-solid fa-phone text-warning me-2"></i> 01768-080682, 01894-561320</span>
+            </div>
+            <div>
+                <a href="#admission"><i class="fa-solid fa-graduation-cap me-1"></i> অনলাইন ভর্তি তথ্য</a>
+                <a href="#contact"><i class="fa-solid fa-envelope me-1"></i> যোগাযোগ</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Banner Image -->
+    <header class="main-banner">
+        <div class="container-fluid p-0">
+            <img src="image2.jpg" alt="জামিয়া নূরে মদীনা গাজীপুর ব্যানার" class="banner-img">
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-lg-none fw-bold" href="#">জামিয়া নূরে মদীনা</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home"><i class="fa-solid fa-house me-1"></i> হোম</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about"><i class="fa-solid fa-landmark me-1"></i> জামিয়া পরিচিতি</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#principal"><i class="fa-solid fa-user-tie me-1"></i> মুহতামিম বাণী</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#departments"><i class="fa-solid fa-book-quran me-1"></i> শিক্ষা বিভাগসমূহ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#campus"><i class="fa-solid fa-building-columns me-1"></i> আমাদের ক্যাম্পাস</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#admission"><i class="fa-solid fa-user-plus me-1"></i> ভর্তি নির্দেশিকা</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#routine"><i class="fa-solid fa-clock me-1"></i> রুটিন ও নিয়মাবলী</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq"><i class="fa-solid fa-circle-question me-1"></i> প্রশ্নোত্তর</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact"><i class="fa-solid fa-address-book me-1"></i> যোগাযোগ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Notice Ticker -->
+    <div class="container mt-3">
+        <div class="ticker-box d-flex align-items-center">
+            <div class="ticker-title d-none d-sm-block text-nowrap">
+                <i class="fa-solid fa-bullhorn me-1"></i> জরুরি নোটিশ:
+            </div>
+            <div class="p-2 w-100 overflow-hidden">
+                <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+                    <span class="fw-bold text-danger">★ ভর্তি চলছে!</span> নার্সারী থেকে দাওরায়ে হাদীস (মাস্টার্স) পর্যন্ত বালক ও বালিকা উভয় শাখায় নতুন শিক্ষাবর্ষে ভর্তি চলছে। 
+                    <span class="fw-bold text-success ms-4">★ বিশেষ সুযোগ:</span> দাওরা জামাতের দরিদ্র ও মেধাবী ছাত্রীদের জন্য বিশেষ সুযোগ সুবিধার ব্যবস্থা রয়েছে। 
+                    <span class="ms-4"><i class="fa-solid fa-phone"></i> বিস্তারিত জানতে যোগাযোগ করুন: 01768-080682, 01894-561320</span>
+                </marquee>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Stats / Highlights -->
+    <section class="py-5" id="home">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="quick-stat-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h3 class="fw-bold mb-1">দাওরায়ে হাদীস</h3>
+                        <p class="mb-0 text-white-50">মাস্টার্স সমমান শিক্ষা</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="quick-stat-card">
+                        <i class="fa-solid fa-venus-mars"></i>
+                        <h3 class="fw-bold mb-1">পৃথক ক্যাম্পাস</h3>
+                        <p class="mb-0 text-white-50">বালক ও বালিকা আলাদা শাখা</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="quick-stat-card">
+                        <i class="fa-solid fa-bed"></i>
+                        <h3 class="fw-bold mb-1">আবাসিক সুবিধা</h3>
+                        <p class="mb-0 text-white-50">আবাসিক, অনাবাসিক ও ডে-কেয়ার</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="quick-stat-card">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        <h3 class="fw-bold mb-1">বিশেষ সুযোগ</h3>
+                        <p class="mb-0 text-white-50">মেধাবী ও দরিদ্রদের বৃত্তি</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5 bg-white" id="about">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">জামিয়া নূরে মদীনা গাজীপুর পরিচিতি</h2>
+                <p class="section-subtitle">ইসলামী শিক্ষা, নৈতিকতা ও আধুনিক দর্শনের এক অনন্য সমন্বয়</p>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold text-success mb-3"><i class="fa-solid fa-mosque me-2"></i> দ্বীনি শিক্ষার নির্ভরযোগ্য প্রতিষ্ঠান</h3>
+                    <p class="fs-5 text-justify" style="line-height: 1.8;">
+                        গাজীপুর মহানগরের এক মনোরম ও শান্ত পরিবেশে অবস্থিত <strong>'জামিয়া নূরে মদীনা গাজীপুর'</strong>। কুরআন ও সুন্নাহর সহীহ শিক্ষার প্রচার ও প্রসারে এবং একটি আদর্শ ইসলামী সমাজ গঠনে এই জামিয়া নিরলসভাবে সেবা দিয়ে যাচ্ছে।
+                    </p>
+                    <p class="text-secondary text-justify">
+                        আমাদের লক্ষ্য শুধু প্রথাগত শিক্ষাদান নয়; বরং প্রত্যেক শিক্ষার্থীকে দ্বীনি জ্ঞানে পারদর্শী করার পাশাপাশি সুচরিত্রবান, দেশপ্রেমিক ও সুনাগরিক হিসেবে গড়ে তোলা। নার্সারী স্তর থেকে শুরু করে সর্বোচ্চ ডিগ্রি 'দাওরায়ে হাদীস (মাস্টার্স)' পর্যন্ত সুশৃঙ্খল পাঠদান কার্যক্রম পরিচালিত হয়।
+                    </p>
+                    <div class="row g-3 mt-2">
+                        <div class="col-sm-6">
+                            <div class="p-3 border rounded bg-light">
+                                <h5 class="fw-bold text-dark mb-1"><i class="fa-solid fa-check-circle text-success me-2"></i> লক্ষ্য ও উদ্দেশ্য</h5>
+                                <p class="small text-muted mb-0">কুরআন-হাদীসের সঠিক জ্ঞান বিতরণ ও আদর্শ সুন্নতি জিন্দেগি গঠন।</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-3 border rounded bg-light">
+                                <h5 class="fw-bold text-dark mb-1"><i class="fa-solid fa-shield-halved text-success me-2"></i> পর্দা ও পরিবেশ</h5>
+                                <p class="small text-muted mb-0">ছাত্রীদের জন্য রয়েছে সম্পূর্ণ স্বতন্ত্র ও সুসুরক্ষিত বালিকা ক্যাম্পাস।</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="facebook_1773590442349_7438977486710156131.jpg" alt="জামিয়া ভবন" class="building-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal Message Section -->
+    <section class="py-5" id="principal" style="background-color: #f1f5f9;">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">মুহতামিম সাহেবের বাণী</h2>
+                <p class="section-subtitle">প্রতিষ্ঠানের সার্বিক দিকনির্দেশনা ও বার্তা</p>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-4 text-center">
+                    <img src="image1.jpg" alt="আলহাজ্ব হাফেজ মাওলানা নজরুল ইসলাম" class="principal-img mb-3">
+                    <h4 class="fw-bold text-dark mb-1">আলহাজ্ব হাফেজ মাওলানা নজরুল ইসলাম</h4>
+                    <p class="badge bg-success fs-6 fw-normal px-3 py-2">মুহতামিম, জামিয়া নূরে মদীনা গাজীপুর</p>
+                </div>
+                <div class="col-lg-8">
+                    <div class="custom-card p-4 p-md-5">
+                        <i class="fa-solid fa-quote-left display-3 text-success opacity-25 mb-3"></i>
+                        <h4 class="fw-bold text-success mb-3">বিসমিল্লাহির রহমানির রহীম</h4>
+                        <p class="fs-5 text-justify" style="line-height: 1.9;">
+                            নাহমাদুহু ওয়া নুসাল্লি 'আলা রাসূলিহিল কারীম। আম্মা বা'দ।<br><br>
+                            সমস্ত প্রশংসা মহান আল্লাহ তাআলার জন্য, যিনি আমাদেরকে দ্বীনে ইসলামের খেদমতে কবুল করেছেন। জামিয়া নূরে মদীনা গাজীপুর প্রতিষ্ঠা করার মূল উদ্দেশ্য হলো আমাদের আগামী প্রজন্মকে ঈমান, আমল ও সহীহ দ্বীনি জ্ঞানে ভূষিত করা। 
+                        </p>
+                        <p class="text-secondary text-justify">
+                            বর্তমান ফেতনার যুগে সন্তানদের সঠিক দ্বীনি শিক্ষা প্রদান করা অত্যন্ত জরুরী। আমাদের জামিয়ায় দক্ষ, অভিজ্ঞ ও নিষ্ঠাবান শিক্ষকমণ্ডলী দ্বারা শিক্ষার্থীদের নিবিড় পরিচর্যা করা হয়। বালক ও বালিকাদের জন্য পৃথক ও নিরাপদ পরিবেশে সর্বোচ্চ মানের শিক্ষার ব্যবস্থা আমরা সুনিশ্চিত করেছি। 
+                        </p>
+                        <p class="text-secondary text-justify mb-0">
+                            আল্লাহ তাআলা আমাদের এই ক্ষুদ্র প্রচেষ্টাকে কবুল করুন এবং এই জামিয়াকে উম্মতের হেদায়েতের কেন্দ্রবিন্দু হিসেবে কবুল করুন। আমীন।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Departments Section -->
+    <section class="py-5 bg-white" id="departments">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">শিক্ষা বিভাগসমূহ</h2>
+                <p class="section-subtitle">গুণগত মানসম্পন্ন ও পরিকল্পিত দ্বীনি শিক্ষা ব্যবস্থা</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Dept 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="custom-card p-4 text-center">
+                        <div class="dept-icon-box mx-auto">
+                            <i class="fa-solid fa-child"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">আদর্শ নূরানী মক্তব বিভাগ</h4>
+                        <p class="text-muted small">
+                            ছোট শিশুদের জন্য বিশুদ্ধ কুরআন তেলাওয়াত, প্রয়োজনীয় দোয়া, মাসআলা-মাসায়েল ও প্রাথমিক বাংলা-ইংরেজি-গণিত শিক্ষার সুব্যবস্থা।
+                        </p>
+                    </div>
+                </div>
+                <!-- Dept 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="custom-card p-4 text-center">
+                        <div class="dept-icon-box mx-auto">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">নাজেরা বিভাগ</h4>
+                        <p class="text-muted small">
+                            সহীহ ও সুন্দর সুরের সাথে তাজবীদ সহকারে পুরো পবিত্র কুরআনুল কারীম দেখে নিখুঁতভাবে পড়ার নিবিড় প্রশিক্ষণ।
+                        </p>
+                    </div>
+                </div>
+                <!-- Dept 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="custom-card p-4 text-center">
+                        <div class="dept-icon-box mx-auto">
+                            <i class="fa-solid fa-quran"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">হিফজুল কুরআন বিভাগ</h4>
+                        <p class="text-muted small">
+                            আন্তর্জাতিক মানের তাজবীদ ও সুর অনুসরণ করে আন্তর্জাতিক মানসম্পন্ন অভিজ্ঞ হাফেজ দ্বারা দ্রুত ও সুসংহত হিফজ সম্পন্ন করণ।
+                        </p>
+                    </div>
+                </div>
+                <!-- Dept 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="custom-card p-4 text-center">
+                        <div class="dept-icon-box mx-auto">
+                            <i class="fa-solid fa-book-quran"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">কিতাব বিভাগ</h4>
+                        <p class="text-muted small">
+                            ইবতেদাইয়্যাহ হতে শুরু করে সর্বোচ্চ স্তর <strong>দাওরায়ে হাদীস (মাস্টার্স)</strong> পর্যন্ত আরবি সাহিত্য, তাফসীর, হাদীস ও ফিকহ শাস্ত্রের সুবিশাল পাঠদান।
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scholarship Highlight -->
+            <div class="scholarship-box text-center mt-5">
+                <h3 class="fw-bold text-danger mb-2"><i class="fa-solid fa-gift me-2"></i> বিশেষ ছাড় ও সুযোগ সুবিধা</h3>
+                <p class="fs-5 text-dark mb-0 fw-semibold">
+                    দাওরা জামাতের দরিদ্র ও মেধাবী ছাত্রীদের জন্য বিশেষ সুযোগ সুবিধার ব্যবস্থা রয়েছে।
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus & Facilities Section -->
+    <section class="py-5" id="campus" style="background-color: #f8fafc;">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">আমাদের ক্যাম্পাস ও সুবিধাসমূহ</h2>
+                <p class="section-subtitle">ছাত্র ও ছাত্রীদের জন্য সম্পূর্ণ পৃথক, নিরাপদ ও মনোরম পরিবেশ</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-md-6">
+                    <div class="custom-card p-4 border-start border-4 border-success">
+                        <h4 class="fw-bold text-success mb-3"><i class="fa-solid fa-mars me-2"></i> বালক শাখা (ক্যাম্পাস)</h4>
+                        <ul class="list-unstyled text-secondary lh-lg mb-0">
+                            <li><i class="fa-solid fa-check text-success me-2"></i> পর্যাপ্ত আলো-বাতাসপূর্ণ আধুনিক শ্রেণীকক্ষ।</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i> সুশৃঙ্খল আবাসন ও স্বাস্থ্যসম্মত খাবার ব্যবস্থা।</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i> ২৪ ঘণ্টা শিক্ষকমণ্ডলীর সার্বক্ষণিক তত্ত্বাবধান।</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i> মনোরম জামে মসজিদ ও অজুখানা।</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="col-12">
+                        <div class="custom-card p-4 border-start border-4 border-danger">
+                            <h4 class="fw-bold text-danger mb-3"><i class="fa-solid fa-venus me-2"></i> বালিকা শাখা (মহিলা মাদরাসা)</h4>
+                            <ul class="list-unstyled text-secondary lh-lg mb-0">
+                                <li><i class="fa-solid fa-check text-danger me-2"></i> সম্পূর্ণ পর্দাঘেরা ও নিরাপদ নিজস্ব বহুতল ভবন।</li>
+                                <li><i class="fa-solid fa-check text-danger me-2"></i> অভিজ্ঞ শিক্ষয়িত্রী ও নিরাপত্তা প্রহরী দ্বারা পরিচালিত।</li>
+                                <li><i class="fa-solid fa-check text-danger me-2"></i> মেয়েদের হিফজ বিভাগ ও কিতাব বিভাগের বিশেষ ব্যবস্থা।</li>
+                                <li><i class="fa-solid fa-check text-danger me-2"></i> ডে-কেয়ার এবং ছোট বাচ্চাদের বিশেষ পরিচর্যা।</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="custom-card p-4 text-center">
+                        <i class="fa-solid fa-house-user display-5 text-primary mb-3"></i>
+                        <h5 class="fw-bold">আবাসিক ব্যবস্থা</h5>
+                        <p class="text-muted small">মনোরম ও পরিষ্কার-পরিচ্ছন্ন পরিবেশে সার্বক্ষণিক থাকার চমৎকার সুব্যবস্থা।</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="custom-card p-4 text-center">
+                        <i class="fa-solid fa-person-walking-luggage display-5 text-warning mb-3"></i>
+                        <h5 class="fw-bold">অনাবাসিক ব্যবস্থা</h5>
+                        <p class="text-muted small">স্থানীয় শিক্ষার্থীদের জন্য নির্দিষ্ট সময়ে এসে ক্লাসে অংশগ্রহণের সুযোগ।</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="custom-card p-4 text-center">
+                        <i class="fa-solid fa-hands-holding-child display-5 text-info mb-3"></i>
+                        <h5 class="fw-bold">ডে-কেয়ার সুবিধা</h5>
+                        <p class="text-muted small">কর্মজীবী পিতা-মাতার সন্তানদের জন্য সারাদিন নিরাপদ পরিচর্যা ও শিক্ষা।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Section -->
+    <section class="py-5 bg-white" id="admission">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">ভর্তি সংক্রান্ত বিস্তারিত তথ্য</h2>
+                <p class="section-subtitle">নার্সারী থেকে দাওরায়ে হাদীস (মাস্টার্স) পর্যন্ত</p>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-lg-7">
+                    <h4 class="fw-bold text-dark mb-4"><i class="fa-solid fa-clipboard-list text-success me-2"></i> ভর্তির নিয়মাবলী ও প্রয়োজনীয় কাগজপত্র</h4>
+                    <div class="accordion" id="admissionAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#req1">
+                                    ১. প্রয়োজনীয় কাগজপত্র
+                                </button>
+                            </h2>
+                            <div id="req1" class="accordion-collapse collapse show" data-bs-parent="#admissionAccordion">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li>শিক্ষার্থীর জন্ম নিবন্ধনের সত্যায়িত ফটোকপি।</li>
+                                        <li>পিতা/অভিভাবকের জাতীয় পরিচয়পত্রের (NID) ফটোকপি।</li>
+                                        <li>সদ্য তোলা পাসপোর্ট সাইজের ২ কপি রঙিন ছবি।</li>
+                                        <li>পূর্ববর্তী মাদরাসা/স্কুলের ছাড়পত্র (যদি থাকে)।</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#req2">
+                                    ২. ভর্তি পরীক্ষা ও ভাইভা
+                                </button>
+                            </h2>
+                            <div id="req2" class="accordion-collapse collapse" data-bs-parent="#admissionAccordion">
+                                <div class="accordion-body">
+                                    নূরানী ও নাজেরা বিভাগে মৌখিক পরীক্ষার মাধ্যমে এবং কিতাব বিভাগে লিখিত ও মৌখিক মূল্যায়নের মাধ্যমে ভর্তি নেওয়া হয়।
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#req3">
+                                    ৩. বিশেষ সুযোগ-সুবিধা
+                                </button>
+                            </h2>
+                            <div id="req3" class="accordion-collapse collapse" data-bs-parent="#admissionAccordion">
+                                <div class="accordion-body">
+                                    দাওরা জামাতের দরিদ্র, এতিম ও অত্যন্ত মেধাবী ছাত্রীদের জন্য বিশেষ ছাড় এবং অনুদানের সুবিধা রয়েছে।
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="custom-card p-4 p-md-5 bg-light border">
+                        <h4 class="fw-bold text-success mb-3"><i class="fa-solid fa-paper-plane me-2"></i> অগ্রিম অনলাইন ভর্তি আগ্রহ</h4>
+                        <p class="small text-muted mb-4">নিচের ফর্মটি পূরণ করুন, আমাদের ভর্তি শাখা থেকে আপনার সাথে যোগাযোগ করা হবে।</p>
+                        <form onsubmit="alert('আপনার আবেদনটি সফলভাবে গ্রহণ করা হয়েছে। শীঘ্রই মাদরাসা কর্তৃপক্ষ আপনার সাথে যোগাযোগ করবে।'); return false;">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">শিক্ষার্থীর নাম</label>
+                                <input type="text" class="form-control" required placeholder="শিক্ষার্থীর নাম লিখুন">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">অভিভাবকের মোবাইল নাম্বার</label>
+                                <input type="tel" class="form-control" required placeholder="017XXXXXXXX">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">আকাঙ্ক্ষিত বিভাগ</label>
+                                <select class="form-select" required>
+                                    <option value="">বিভাগ নির্বাচন করুন</option>
+                                    <option>আদর্শ নূরানী মক্তব বিভাগ</option>
+                                    <option>নাজেরা বিভাগ</option>
+                                    <option>হিফজুল কুরআন বিভাগ</option>
+                                    <option>কিতাব বিভাগ (বালক)</option>
+                                    <option>কিতাব/দাওরায়ে হাদীস (বালিকা)</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold">শাখা</label>
+                                <select class="form-select" required>
+                                    <option value="">শাখা নির্বাচন করুন</option>
+                                    <option>আবাসিক</option>
+                                    <option>অনাবাসিক</option>
+                                    <option>ডে-কেয়ার</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100 py-2 fw-bold"><i class="fa-solid fa-paper-plane me-1"></i> জমা দিন</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Routine Section -->
+    <section class="py-5" id="routine" style="background-color: #f1f5f9;">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">দৈনন্দিন সময়সূচী ও নিয়মাবলী</h2>
+                <p class="section-subtitle">আবাসিক শিক্ষার্থীদের সুশৃঙ্খল জীবনযাপনের নমুনা</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="table-responsive bg-white rounded shadow-sm">
+                        <table class="table table-bordered table-striped align-middle mb-0 routine-table">
+                            <thead>
+                                <tr>
+                                    <th>সময়সূচী</th>
+                                    <th>কার্যক্রম</th>
+                                    <th>বিবরণ</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-bold text-success">ভোর ৪:৩০ - ফজরের নামাজ</td>
+                                    <td>জাগ্রত ও প্রাতঃভ্রমণ/অজু</td>
+                                    <td>তাহাজ্জুদ, জামাতে ফজর ও প্রাতঃকালীন তেলাওয়াত</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-success">সকাল ৭:০০ - ৮:৩০</td>
+                                    <td>প্রথম পিরিয়ড ও প্রাতরাশ</td>
+                                    <td>সকালের নাস্তা ও প্রথম ঘণ্টার পাঠদান</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-success">সকাল ৯:০০ - জোহর</td>
+                                    <td>প্রধান ক্লাসসমূহ</td>
+                                    <td>কিতাব ও হিফজ বিভাগের নিবিড় পাঠদান</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-success">জোহর - আসর</td>
+                                    <td>দপুরের খাবার ও কায়লুলা</td>
+                                    <td>নামাজ, মধ্যাহ্নভোজ ও কায়লুলা (বিশ্রাম)</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-success">আসর - মাগরিব</td>
+                                    <td>ব্যায়াম ও হালকা নাস্তা</td>
+                                    <td>শারীরিক চর্চা, দ্বীনি আলোচনা ও মাগরিবের প্রস্তুতি</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-success">মাগরিব - এশা</td>
+                                    <td>তাকরার ও মুতালাআ</td>
+                                    <td>সন্ধ্যা कालीन পড়াশোনা ও পাঠ্যভ্যাস</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-bold text-success">রাত ১০:০০</td>
+                                    <td>রাত্রিকালীন বিশ্রাম</td>
+                                    <td>পড়াশোনা সমাপ্তি ও লাইট অফ</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5 bg-white" id="faq">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">সাধারণ জিজ্ঞাসা (FAQ)</h2>
+                <p class="section-subtitle">মাদরাসা সম্পর্কে সচরাচর জিজ্ঞাসিত প্রশ্নাবলী</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    প্রশ্ন: এখানে কি বালক ও বালিকা দুই শাখাই আছে?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    হ্যাঁ, আমাদের প্রতিষ্ঠানে বালক এবং বালিকা উভয় শাখায় সম্পূর্ণ আলাদা আলাদা ক্যাম্পাস ও বহুতল ভবনের ব্যবস্থা রয়েছে।
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    প্রশ্ন: কিতাব বিভাগে কোন শ্রেণী পর্যন্ত পড়ালেখা হয়?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    আমাদের এখানে প্রাথমিক স্তর থেকে শুরু করে দাওরায়ে হাদীস (মাস্টার্স সমমান) পর্যন্ত অত্যন্ত দক্ষতার সাথে পাঠদান করা হয়।
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    প্রশ্ন: মেধার ভিত্তিতে কি কোনো ছাড় দেওয়া হয়?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    জী অবশ্যই! বিশেষ করে দাওরা জামাতের দরিদ্র ও মেধাবী ছাত্রীদের জন্য বিশেষ সুযোগ-সুবিধার ব্যবস্থা রয়েছে।
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    প্রশ্ন: অভিভাবকগণ কখন সাক্ষাৎ করতে পারেন?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    নির্ধারিত সাক্ষাৎকার দিনে অভিভাবকগণ কর্তৃপক্ষের অনুমতি সাপেক্ষে সাক্ষাৎ করতে পারেন।
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="py-5" id="contact" style="background-color: #f8fafc;">
+        <div class="container">
+            <div class="section-title-wrap">
+                <h2 class="section-title">যোগাযোগ করুন</h2>
+                <p class="section-subtitle">আমাদের সাথে সরাসরি যোগাযোগের বিস্তারিত ঠিকানা</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="custom-card p-4 p-md-5 bg-white h-100">
+                        <h3 class="fw-bold text-success mb-4"><i class="fa-solid fa-address-card me-2"></i> জামিয়া দপ্তর</h3>
+                        
+                        <div class="d-flex mb-4">
+                            <div class="fs-4 text-success me-3"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h5 class="fw-bold mb-1">ঠিকানা:</h5>
+                                <p class="text-secondary mb-0">
+                                    ডেগেরচালা (খাঁনপাড়া), ৩২নং ওয়ার্ড,<br>
+                                    জাতীয় বিশ্ববিদ্যালয়, গাছা, গাজীপুর মহানগর, গাজীপুর।
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="fs-4 text-success me-3"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h5 class="fw-bold mb-1">মোবাইল নাম্বার:</h5>
+                                <p class="text-secondary mb-0 fw-bold fs-5 text-dark">01768-080682</p>
+                                <p class="text-secondary mb-0 fw-bold fs-5 text-dark">01894-561320</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-4">
+                            <div class="fs-4 text-success me-3"><i class="fa-solid fa-user-tie"></i></div>
+                            <div>
+                                <h5 class="fw-bold mb-1">মুহতামিম:</h5>
+                                <p class="text-secondary mb-0 fw-semibold">
+                                    আলহাজ্ব হাফেজ মাওলানা নজরুল ইসলাম
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex">
+                            <div class="fs-4 text-success me-3"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h5 class="fw-bold mb-1">দাপ্তরিক সময়:</h5>
+                                <p class="text-secondary mb-0">সকাল ৮:০০ - বিকাল ৫:০০ (শুক্রবার ব্যতীত)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="custom-card p-4 p-md-5 bg-white h-100">
+                        <h3 class="fw-bold text-success mb-4"><i class="fa-solid fa-envelope me-2"></i> সরাসরি বার্তা পাঠান</h3>
+                        <form onsubmit="alert('আপনার বার্তাটি পাঠানো হয়েছে। ধন্যবাদ!'); return false;">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">আপনার নাম</label>
+                                    <input type="text" class="form-control" required placeholder="আপনার নাম">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">মোবাইল নাম্বার</label>
+                                    <input type="tel" class="form-control" required placeholder="017XXXXXXXX">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">বিষয়</label>
+                                    <input type="text" class="form-control" required placeholder="বার্তা প্রেরণের বিষয়">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">আপনার বার্তা</label>
+                                    <textarea class="form-control" rows="4" required placeholder="বিস্তারিত লিখুন..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-success px-4 py-2 fw-bold"><i class="fa-solid fa-paper-plane me-1"></i> বার্তা পাঠান</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="text-uppercase"><i class="fa-solid fa-mosque me-2"></i> জামিয়া নূরে মদীনা</h4>
+                    <p class="text-muted small">
+                        গাজীপুর মহানগরের স্বনামধন্য ইসলামী শিক্ষা প্রতিষ্ঠান। দ্বীনি শিক্ষা ও নৈতিক আদর্শ ছড়াতে আমরা প্রতিশ্রুতবদ্ধ।
+                    </p>
+                    <p class="text-warning small mb-0"><i class="fa-solid fa-star"></i> নার্সারী থেকে দাওরায়ে হাদীস (মাস্টার্স) পর্যন্ত</p>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h4>দ্রুত লিংক</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home"><i class="fa-solid fa-angle-right me-1"></i> হোম</a></li>
+                        <li class="mb-2"><a href="#about"><i class="fa-solid fa-angle-right me-1"></i> পরিচিতি</a></li>
+                        <li class="mb-2"><a href="#departments"><i class="fa-solid fa-angle-right me-1"></i> বিভাগসমূহ</a></li>
+                        <li class="mb-2"><a href="#campus"><i class="fa-solid fa-angle-right me-1"></i> ক্যাম্পাস</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h4>গুরুত্বপূর্ণ</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#admission"><i class="fa-solid fa-angle-right me-1"></i> ভর্তি তথ্য</a></li>
+                        <li class="mb-2"><a href="#routine"><i class="fa-solid fa-angle-right me-1"></i> সময়সূচী</a></li>
+                        <li class="mb-2"><a href="#faq"><i class="fa-solid fa-angle-right me-1"></i> প্রশ্নোত্তর</a></li>
+                        <li class="mb-2"><a href="#contact"><i class="fa-solid fa-angle-right me-1"></i> যোগাযোগ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h4>যোগাযোগের স্থান</h4>
+                    <p class="small text-muted mb-2"><i class="fa-solid fa-location-dot text-warning me-2"></i> ডেগেরচালা (খাঁনপাড়া), ৩২নং ওয়ার্ড, জাতীয় বিশ্ববিদ্যালয়, গাছা, গাজীপুর মহানগর, গাজীপুর।</p>
+                    <p class="small text-white fw-bold mb-1"><i class="fa-solid fa-phone text-warning me-2"></i> 01768-080682</p>
+                    <p class="small text-white fw-bold"><i class="fa-solid fa-phone text-warning me-2"></i> 01894-561320</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p class="mb-0 text-muted">© সর্বস্বত্ব সংরক্ষিত - <strong>জামিয়া নূরে মদীনা গাজীপুর</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Phone Button -->
+    <a href="tel:01768080682" class="floating-btn" title="সরাসরি কল করুন">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
